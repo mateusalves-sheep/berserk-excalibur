@@ -91,7 +91,7 @@ Projeto desenvolvido colaborativamente por:
 - **Marcos** — Desenvolvimento dos inimigos.
 - **Matheus Henrique** — Desenvolvimento das fases.
 
-## 📚 Objetivo acadêmico
+## Objetivo acadêmico
 
 O projeto tem como objetivo aplicar conhecimentos de programação e desenvolvimento de software na construção de um jogo digital, explorando conceitos como:
 
