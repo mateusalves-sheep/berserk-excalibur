@@ -1,6 +1,6 @@
 # Berserk Excalibur
 
-Um jogo 2D desenvolvido em **TypeScript** utilizando a engine **Excalibur.js**, com perspectiva top-down, combate por projéteis, inimigos e exploração de ambientes.
+Um jogo 2D desenvolvido em **TypeScript** utilizando o framework **Excalibur.js**, com perspectiva top-down, combate por projéteis, inimigos e exploração de ambientes.
 
 O projeto foi desenvolvido como parte de um trabalho acadêmico, envolvendo desenvolvimento de jogos, programação orientada a objetos, controle de versão e colaboração em equipe.
 
